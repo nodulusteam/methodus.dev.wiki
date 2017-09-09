@@ -1,0 +1,1 @@
+Methodulus is trying to relieve the programmer of the hassle of implementing remote procedure call logic, while allowing him to focus on developing his "brain code" instead of communication boiler plates.
